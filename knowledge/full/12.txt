@@ -1,4 +1,4 @@
-retrieved: 2026-12-01
+retrieved: 2026-12-08
 Washington, DC Airbnb Data 2026:
 Revenue & Occupancy The short answer
  Washington, DC Airbnb Market at a Glance
@@ -74,7 +74,7 @@ These amounts come before housing costs.
 Where the mortgage or rent is less each month, the difference is profit;
 a home owned outright keeps it all after property tax, home insurance and any HOA or condo fees.
 Washington, DC Airbnb Income, Expenses and Profit per Year
- *]:border-b-0"> A year of income, running costs and what is left for housing costs for an average and a top-quarter Washington, DC Airbnb Line Average listing Top-quarter listing 
+ A year of income, running costs and what is left for housing costs for an average and a top-quarter Washington, DC Airbnb Line Average listing Top-quarter listing 
  Money in 
  Nightly bookings $31,013 $51,510 
  Cleaning fees guests pay 10% of Washington, DC bookings $3,380 $5,610 
@@ -111,6 +111,18 @@ Lines are rounded, and each total adds up the lines shown.
 Estimate Your Own Washington, DC Airbnb Profit
  The estimate starts from Washington, DC's average listing, run by its owner.
 Change how the listing performs, who runs it and who cleans to see what is left for the mortgage or rent.
+How it performs Average $34,393 Top quarter $57,120 
+ Who runs it You Co-host 10% Full service 20% 
+ Cleaning Hire a cleaner Clean it yourself 
+ The cleaning fee guests pay covers the cleaner.
+Left for the mortgage or rent
+ $1,850 a month 
+ Bookings $34,393 
+ Running costs −$12,240 
+ Left, a year $22,153 
+ Before the mortgage or rent, property tax and home insurance.
+Bookings are Washington, DC's figures for the past 12 months;
+an estimate, not tax or financial advice.
 To work out the profit on one Washington, DC home, with its price, its mortgage or rent and your own costs, use the Airbnb profit calculator .
 It starts from the comparable listings around the address.
 How Washington, DC's Top Earners Get There
@@ -589,21 +601,21 @@ Superhosts 53.8%
  Instant Book enabled 30.3% 
  Simplified Pricing 90.1% 
  Largest Airbnb Management Companies in Washington, DC
- 48 management companies run five or more active Airbnb listings in Washington, DC, and companies run 16% of its Airbnb homes.
-Sojourn DC is the largest, with 210 listings and an average guest rating of 4.79;
-the next largest are Home Sweet City , Moonis And Rabia , RoomPicks and Stay Bubo .
+ 31 management companies run five or more active Airbnb listings in Washington, DC, and companies run 16% of its Airbnb homes.
+Sojourn DC is the largest, with 213 listings and an average guest rating of 4.79;
+the next largest are Home Sweet City , RoomPicks , Christian Alexander Properties and Stay Bubo .
 Among the five largest, Home Sweet City's homes rate highest, at 4.85.
 The five largest run 9% of Washington, DC's Airbnb homes
  Share of Washington, DC's Airbnb homes each company runs as host or co-host
- Sojourn DC 4% · 210 
- Home Sweet City 2% · 88 
- Moonis And Rabia 1% · 49 
+ Sojourn DC 4% · 213 
+ Home Sweet City 2% · 87 
  RoomPicks 1% · 47 
- Stay Bubo 1% · 39 
+ Christian Alexander Properties 1% · 40 
+ Stay Bubo 1% · 38 
  All other listings 91% 
- Listings each company runs as host or co-host, 12 months to October 2026.
+ Listings each company runs as host or co-host, 12 months to November 2026.
 Guest ratings average each listing's Airbnb rating, weighted by its reviews.
-See all 48 companies ranked in the Washington Airbnb management ranking, with how their homes earn against similar ones.
+See all 31 companies ranked in the Washington Airbnb management ranking, with how their homes earn against similar ones.
 Nearby markets
  Washington, DC vs.
 Nearby Airbnb Markets

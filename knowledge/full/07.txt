@@ -1,4 +1,4 @@
-retrieved: 2026-12-01
+retrieved: 2026-12-08
 Topic no.
 415, Renting residential and vacation property | Internal Revenue Service 
  Skip to main content
@@ -111,7 +111,6 @@ Individuals
  Contact your local IRS office 
  Contact an international IRS office 
  Tax topics 
- Other languages 
  If you receive rental income for the use of a dwelling unit, such as a house or an apartment, you may deduct certain expenses.
 These expenses, which may include mortgage interest, real estate taxes, casualty losses, maintenance, utilities, insurance, and depreciation, will reduce the amount of rental income that's subject to tax.
 You'll generally report such income and expenses on Form 1040, U.S.
