@@ -1,4 +1,4 @@
-retrieved: 2026-12-08
+retrieved: 2026-12-15
 Washington, DC Airbnb Data 2026:
 Revenue & Occupancy The short answer
  Washington, DC Airbnb Market at a Glance
@@ -90,8 +90,7 @@ about 2% −$690 −$1,140
  Repairs and upkeep Including linens and small replacements:
 about 3% −$1,030 −$1,710 
  Short-term rental insurance One policy, on top of Airbnb's free AirCover −$340 −$340 
- Permit and registration Where one is required:
-see Washington, DC's Airbnb rules −$170 −$170 
+ Permit and registration Where one is required −$170 −$170 
  Management $0 when you run it;
 co-hosts charge from about 10% of nightly bookings $0 $0 
  Pricing and messaging tools Optional;
@@ -125,6 +124,7 @@ Bookings are Washington, DC's figures for the past 12 months;
 an estimate, not tax or financial advice.
 To work out the profit on one Washington, DC home, with its price, its mortgage or rent and your own costs, use the Airbnb profit calculator .
 It starts from the comparable listings around the address.
+Own a Washington, DC real estate or property management site? Embed a free Washington, DC Airbnb calculator .
 How Washington, DC's Top Earners Get There
  More nights booked.
 The busiest quarter of Washington, DC listings are booked on 71% or more of their nights, against 50% for the median listing.
@@ -225,13 +225,10 @@ July stays are booked furthest ahead
  Dec 24 Mar 25 Jun 25 Sep 25 Dec 25 Mar 26 Jun 26 Sep 26 
  Permits
  Airbnb Permits and Registration in Washington, DC
- Yes, with a $99 two-year DLCP license for owners' primary homes only.
-Whole-home stays while the host is away are capped at 90 nights a year;
-Airbnb collects the 15.95% tax.
-66% of the 4,785 active listings in Washington, DC display a registration, permit or license number.
+ 66% of the 4,785 active listings in Washington, DC display a registration, permit or license number.
 The share shows what hosts display, not what local rules allow:
 it can't show whether new permits are still issued, or whether limits on nights, zones or property types apply.
-The permit, operating limits and taxes on a stay are set out in the Washington, DC Airbnb regulations , each rule linked to its official source and checked October 2026.
+Registration, permit, zoning and occupancy-tax rules vary by address and change often, so confirm them with the DC government before buying or listing in Washington, DC.
 Neighborhoods
  Best Neighborhoods for Airbnb in Washington, DC
  AirROI's area guide picks eight Washington, DC neighborhoods that draw short-term rental guests, led by Adams Morgan, Georgetown and Capitol Hill.
@@ -648,7 +645,7 @@ Busier, better-run listings do far better:
 the top quarter took in $5,210 or more in a typical month.
 How much can I make on Airbnb in Washington, DC? It depends most on the home's size, location and how it's run.
 The middle half of Washington, DC listings earn between $1,590 and $5,210 in a typical month, and the top tenth $8,340 or more.
-For one home, enter its address and bedroom count in the Airbnb calculator :
+For one home, enter its address and bedroom count in the Airbnb revenue estimator :
 it compares the home with similar listings nearby.
 What is the average Airbnb occupancy rate in Washington, DC? Listings in Washington, DC were booked on 45% of available nights over the past year.
 That compares with 41% for the U.S.
@@ -656,15 +653,14 @@ average.
 October is usually the busiest month.
 How much does an Airbnb cost per night in Washington, DC? The average booked night in Washington, DC cost $258 before fees.
 Half of listings charge between $130 and $305, so bedroom count and location move the price more than the average suggests.
-Do you need a permit for an Airbnb in Washington, DC? Yes, if you own and live in the home:
-Washington, DC homeowners can host short stays with a $99 two-year license from the Department of Licensing and Consumer Protection, and whole-home stays while away are capped at 90 nights a year.
-The Washington, DC Airbnb regulations set out the permit, its cost, the taxes on a stay and the operating limits, each linked to its official source.
+Do you need a permit for an Airbnb in Washington, DC? In Washington, DC, 66% of active listings display a registration, permit or license number.
+The share shows what hosts display, not what the rules allow, so confirm registration, permit and occupancy-tax rules with the DC government before buying.
 Is Airbnb profitable in Washington, DC? Yes, when it's run well.
 The average Washington, DC Airbnb grossed $34,393 in the 12 months to October 2026, 11% below the U.S.
 average of $38,485.
 Run by its owner, with the cleaning fee covering the cleaner and everyday costs for Airbnb's fee, utilities, supplies, upkeep and insurance, $22,153 a year (about $1,850 a month) is left before the mortgage or rent.
 A home that costs less than that to own or rent makes a profit, and a listing at the top-quarter mark leaves about $3,100 a month.
-Check a specific home in the Airbnb estimator .
+Check a specific home in the Airbnb calculator .
 When is Airbnb peak season in Washington, DC? June usually pays best, averaging $5,070 per active listing over the past two years, and February usually pays least.
 The month-by-month table above shows how the latest 12 months played out.
 What is the Airbnb RevPAR in Washington, DC? Each night a Washington, DC listing was open to book earned $120 on average over the past year, booked or not.
@@ -705,15 +701,10 @@ $34,393/yr avg.
 revenue, 45.4% occupancy, $258/night (Nov 2025 – Oct 2026).
 Source:
 a href= https://www.airroi.com/airbnb-data/world AirROI /a /div Copy embed code 
+ Download the raw dataset
+ Need the underlying listing-level records for Washington, DC in CSV, JSON, or Parquet for research, Python notebooks, or GIS mapping?
+ Download the Washington Airbnb dataset (CSV, JSON & Parquet) 
  Need this programmatically? The same metrics are available through the AirROI Airbnb Data API and bulk downloads in the data portal .
-Reviewed by
- Jun Zhou 
- Founder, AirROI
- LinkedIn More from Jun 
- Jun Zhou founded AirROI and has spent decades in the short-term rental industry, working on big data analytics, machine learning and revenue management.
-The platform he built now powers tens of thousands of hosts, property managers and investors.
-Academics, researchers, financial institutions, government councils and tourism boards use AirROI’s data to inform their research, planning and investment decisions.
-LinkedIn More from Jun 
- Get This Data by API
+Get This Data by API
  The figures on this page come from the AirROI Airbnb Data API , which serves listing-level revenue, occupancy and nightly-rate data for markets like Washington in more than 190 countries.
 Get API Access

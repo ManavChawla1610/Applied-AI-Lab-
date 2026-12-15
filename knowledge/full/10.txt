@@ -1,4 +1,4 @@
-retrieved: 2026-12-08
+retrieved: 2026-12-15
 Airbnb:
 Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences 
  How-to • Host
@@ -39,7 +39,7 @@ Government identification may not be collected in all cases—visit our Help Cen
 Reservation screening using machine learning is designed to redirect reservations that may have a higher risk of being associated with a potential party and property damage.
 This feature is currently available in the US, Canada, and Australia, with the goal of expanding to global coverage (where feasible and legally permissible).
 Visit our Help Center for more information.
-Did this help?
+Did this article help?
  Related articles
  Guide • Home host
  Getting protected through AirCover for Hosts 
