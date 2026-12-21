@@ -1,4 +1,4 @@
-retrieved: 2026-12-15
+retrieved: 2026-12-21
 Airbnb:
 Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences 
  Rules
@@ -16,6 +16,7 @@ Under those provisions, hosts instruct and authorize Airbnb to collect and remit
 If a host believes applicable laws exempt the host from collecting a tax that Airbnb collects and remits on the host's behalf, the host has agreed that, by accepting the reservation, the host is waiving that exemption.
 If a host does not want to waive an exemption the host believes exists, the host should not accept the reservation.
 Did this article help?
+ Yes No 
  Related articles
  Rules • Home host
  Responsible Hosting in Amalfi, Italy 

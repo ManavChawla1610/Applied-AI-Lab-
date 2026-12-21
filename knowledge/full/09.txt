@@ -1,4 +1,4 @@
-retrieved: 2026-12-15
+retrieved: 2026-12-21
 Airbnb:
 Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences 
  How-to
@@ -47,6 +47,7 @@ Airbnb service fees for service and experience hosts
 For experience reservations, we typically charge a single 20% service fee.
 We reserve the right to change our service fees at any time, and any changes will be made in accordance with our Terms of Service .
 Did this article help?
+ Yes No 
  Related articles
  How-to • Guest
  Service fee refunds for home stays 
