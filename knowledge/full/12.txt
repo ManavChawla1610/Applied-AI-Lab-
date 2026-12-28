@@ -1,6 +1,26 @@
-retrieved: 2026-12-21
+retrieved: 2026-12-28
 Washington, DC Airbnb Data 2026:
-Revenue & Occupancy The short answer
+Revenue & Occupancy 54
+ /100
+ Market Score
+ Selective Market Gross Yield:
+5.8% 
+ Acquisition prices in Washington outpace short-stay earnings, compressing gross yield to 5.8% despite 38% occupancy.
+Investability 20 
+ Elevated home values hold gross yield near 5.8%, tightening margins.
+Demand 74 
+ Full-year homes post 38% occupancy with steady market-average demand.
+Growth 39 
+ Multi-year pace (+6.1%) lags peers, rewarding differentiated listings.
+Regulation 72 
+ Tighter primary-residence rules limit standard short-term hosting (15.5% long-stay).
+Seasonality 68 
+ Manageable off-season dip (59% trough pace) rewards seasonal dynamic pricing.
+Scored across 5 active pillars.
+Compare neighborhood districts and active comps in Atlas.
+How Market Score works 
+ Explore Washington, DC in Atlas 
+ The short answer
  Washington, DC Airbnb Market at a Glance
  Washington, DC is cheaper but busier than the U.S.
 average.
@@ -625,17 +645,17 @@ Nearby markets
 Nearby Airbnb Markets
  Washington, DC earns about as much per listing as Chevy Chase, the top earner of the eight nearby markets in the table, all within 13 km.
 Airbnb markets near Washington, DC:
-distance, revenue, nightly rate and occupancy Market Listings Avg.
+distance, market score, gross yield, revenue, nightly rate and occupancy Market Score Gross Yield Listings Avg.
 annual revenue Avg.
 nightly rate Occupancy 
- Arlington 7 km 948 $34,513 $270 47% 
- Takoma Park 8 km 68 $23,087 $163 47% 
- Capitol Heights 9 km 76 $16,325 $161 40% 
- Hyattsville 9 km 200 $15,690 $135 41% 
- Chevy Chase 10 km 35 $35,757 $273 45% 
- Temple Hills 11 km 49 $16,783 $175 37% 
- College Park 12 km 39 $13,127 $133 44% 
- Bethesda 13 km 159 $21,153 $231 38% 
+ Arlington 7 km 47 5.1% 948 $34,513 $270 47% 
+ Takoma Park 8 km 62 7.0% 68 $23,087 $163 47% 
+ Capitol Heights 9 km – – 76 $16,325 $161 40% 
+ Hyattsville 9 km 48 7.4% 200 $15,690 $135 41% 
+ Chevy Chase 10 km – – 35 $35,757 $273 45% 
+ Temple Hills 11 km – – 49 $16,783 $175 37% 
+ College Park 12 km – – 39 $13,127 $133 44% 
+ Bethesda 13 km 45 4.2% 159 $21,153 $231 38% 
  Markets Similar to Washington, DC
  Markets elsewhere in the United States with a similar nightly rate and occupancy to Washington, DC:
 Phoenix Airbnb data AZ · $247/night · 46.3% 
@@ -646,7 +666,10 @@ Phoenix Airbnb data AZ · $247/night · 46.3%
  Pooler Airbnb data GA · $256/night · 46.6% 
  FAQ
  Washington, DC Airbnb FAQ
- How much do Airbnb hosts make in Washington, DC? An active Washington, DC Airbnb grossed $34,635 on average in the 12 months to November 2026, according to AirROI's tracking of 4,717 active listings.
+ Is Washington, DC a good place to buy an Airbnb in 2026? Washington, DC earns an AirROI Market Score of 54 / 100 , placing it as a selective market where property selection matters.
+Its strongest pillars are Demand (74) and Regulation (72), alongside an estimated 5.8% gross yield across active listings.
+Because local permit rules are restricted, confirm address-level eligibility and HOA rules prior to buying.
+How much do Airbnb hosts make in Washington, DC? An active Washington, DC Airbnb grossed $34,635 on average in the 12 months to November 2026, according to AirROI's tracking of 4,717 active listings.
 That is before cleaning, management, taxes and financing.
 Busier, better-run listings do far better:
 the top quarter took in $5,160 or more in a typical month.
